@@ -26,3 +26,12 @@ Sensor 1:  19.4°C |  46.9% | Sensor 2:  17.0°C |  52.7% | Sensor 3:  16.4°C |
 Sensor 1:  19.5°C |  47.0% | Sensor 2:  17.0°C |  52.7% | Sensor 3:  16.5°C |  55.1% | Sensor 4:  16.5°C |  52.5% | Sensor 5:  16.5°C |  54.5%
 ...
 ```
+
+# Final setup
+This is the final working setup:
+- About 50m of bus wire; wires to sensors kept rather short
+- Sensors daisy chained (no star topology)
+- 120 Ohm termination resistor at sensor ID 5 (last sensor in the chain); probably better to also one at the beginning but working this ways already
+
+![Fullly working setup](./images/full_final_setup.jpg)
+![Detailed view](./images/detailed_setup_view_termination.jpg)
