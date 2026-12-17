@@ -13,6 +13,7 @@ https://de.aliexpress.com/item/1005004705579055.html
 # Exemplary Output
 
 ```bash
+$ python3 -m venv env
 $ source env/bin/activate
 $ python3 read_sensors.py
 Starte Bus-Abfrage aller Sensoren...
