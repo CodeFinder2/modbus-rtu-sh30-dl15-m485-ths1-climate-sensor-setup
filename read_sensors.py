@@ -3,7 +3,7 @@ from pymodbus.client import ModbusSerialClient
 
 SERIAL_PORT = "/dev/ttyUSB0"
 BAUDRATE = 9600
-SENSOR_IDS = [1, 2] # [1, 2, 3, 4, 5]  # Deine konfigurierten IDs
+SENSOR_IDS = [1, 2, 3, 4, 5]  # Deine konfigurierten IDs
 
 client = ModbusSerialClient(
     port=SERIAL_PORT,
